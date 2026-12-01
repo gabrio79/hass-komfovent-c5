@@ -15,6 +15,12 @@ Make sure you have [HACS](https://hacs.xyz) installed.
 3. Restart Home Assistant.
 4. Set up the integration using the UI: [![Add Integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=komfovent_c5)
 
+## Lovelace Dashboard Card
+
+A standalone animated SVG Lovelace card for visualizing Komfovent C5 airflow, temperatures, fans, heat exchanger, and filter status is available via HACS / Home Assistant Marketplace in its own repository:
+
+- **[gabrio79/lovelace-komfovent-c5-card](https://github.com/gabrio79/lovelace-komfovent-c5-card)**
+
 ## Contributions are welcome
 
 If you want to contribute to this please read the [Contribution guidelines](CONTRIBUTING.md)
@@ -31,6 +37,6 @@ If your desired language isn't available there, just open an issue to request it
 
 You can also just do the translations manually in [custom_components/komfovent_c5/translations/](./custom_components/komfovent_c5/translations/) and open a pull request with the changes.
 
-For dashboard example you can use [lovelace_dashboard.md](./lovelace_dashboard.md)
+## Telegram Notifications Package
 
-For Telegram notifications on active alarms and dirty filters, see the ready-to-use Home Assistant package in [packages/komfovent_c5_telegram_alerts.yaml](./packages/komfovent_c5_telegram_alerts.yaml).
+For Telegram notifications on active/cleared alarms and dirty filters, see the ready-to-use Home Assistant package in [packages/komfovent_c5_telegram_alerts.yaml](./packages/komfovent_c5_telegram_alerts.yaml).
